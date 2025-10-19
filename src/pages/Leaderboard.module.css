@@ -1,0 +1,84 @@
+/* src/pages/Leaderboard.module.css */
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #121212;
+  color: white;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+  background: #1e1e1e;
+  padding: 30px 40px;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+.title {
+  margin-top: 0;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #eee;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.listItem {
+  display: flex;
+  align-items: center;
+  padding: 15px 10px;
+  border-bottom: 1px solid #333;
+  font-size: 1.2rem;
+  transition: background-color 0.2s ease;
+}
+
+.listItem:last-child {
+  border-bottom: none;
+}
+
+.listItem:hover {
+  background-color: #2a2a2a;
+}
+
+.rank {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #03dac4;
+  width: 60px;
+  text-align: center;
+}
+
+.name {
+  flex-grow: 1;
+  color: #ddd;
+}
+
+.credits {
+  font-weight: bold;
+  color: #fff;
+}
+
+.backLink {
+  display: block;
+  text-align: center;
+  margin-top: 30px;
+  color: #03dac4;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.backLink:hover {
+  color: white;
+}

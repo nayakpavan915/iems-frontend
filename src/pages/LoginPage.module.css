@@ -1,0 +1,90 @@
+/* src/pages/LoginPage.module.css */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #121212;
+  color: white;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.authBox {
+  padding: 40px;
+  background: #1e1e1e;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  width: 380px;
+  text-align: center;
+  border: 1px solid #333;
+}
+
+.authBox h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  background: #2a2a2a;
+  border: 1px solid #444;
+  color: white;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #6200ea;
+}
+
+.button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.googleButton {
+  background: #4285F4;
+  color: white;
+}
+
+.googleButton:hover {
+  background: #3367d6;
+}
+
+.primaryButton {
+  background: #6200ea;
+  color: white;
+}
+
+.primaryButton:hover {
+  background: #3700b3;
+}
+
+.secondaryButton {
+  background: #03dac4;
+  color: black;
+}
+
+.secondaryButton:hover {
+  background: #018786;
+  color: white;
+}
+
+.error {
+  color: #cf6679;
+  margin-top: 15px;
+  font-weight: bold;
+}
